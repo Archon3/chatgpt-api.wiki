@@ -4,8 +4,7 @@ java spring 기반 chatgpt OPEN API 호출 예시 입니다.
 
 선행작업으로 아래의 사이트 회원가입 후 API Key 발급이 필요합니다.
 
-1. 아래의 사이트를 접속하여 회원가입을 해준다
-   https://platform.openai.com/ 
+1. https://platform.openai.com/ 사이트를 접속하여 회원가입 진행
 2. Billing 정보 기입 필요 - 신용카드 정보 기입. 
 3. API 발급 메뉴 선택 - 오른쪽 상단 메뉴의 View API Keys 선택 후 key 발급
    https://platform.openai.com/account/api-keys
