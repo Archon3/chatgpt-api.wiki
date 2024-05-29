@@ -1,4 +1,4 @@
-### [개요]
+# [개요]
 java spring 기반 chatgpt OPEN API 호출 예시 입니다.
 
 **선행작업으로 아래의 사이트 회원가입 후 API Key 발급이 필요합니다.**
@@ -6,8 +6,7 @@ java spring 기반 chatgpt OPEN API 호출 예시 입니다.
 2. Billing 정보 입력 
 3. API Key 발급 - https://platform.openai.com/account/api-keys
 
-***
-### [Main Logic]
+# [Main Logic]
 OPENAI에서 제공하는 /v1/chat/completions API 호출 로직 구현
 
 - 챗봇, 고객 서비스 자동화, 인터랙티브 게임 등 대화형 서비스에 주로 사용
